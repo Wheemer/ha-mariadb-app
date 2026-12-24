@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.11
+
+- MariaDB packages 11.8.10+ds-1 -> 11.8.10+ds-2.
+
 ## 0.1.10
 
 - MariaDB packages 11.8.9+ds-4 -> 11.8.10+ds-1.
